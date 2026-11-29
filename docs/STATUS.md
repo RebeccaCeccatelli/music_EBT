@@ -9,6 +9,8 @@ final experiments → demo freeze → writing. Thesis: Intro–Experiments draft
 
 **Next (2026-11-16): thesis submitted (tag `thesis-submission`). Backup + tidy-up plan: [TIDY_PLAN.md](TIDY_PLAN.md).**
 
+**Publication plan (2026-11-24): [PUBLICATION_PLAN.md](PUBLICATION_PLAN.md)** — ISMIR 2027 + possibly a separate generalization paper for an ML venue; decide after the call with Alexi on 2026-12-02. 2026-11-28: "Beyond music" section (steering in other domains + constraint-composition prior art).
+
 **Next (2026-11-12): see "Completeness plan" in [thesis_plan.md](thesis_plan.md).** No new experiments; the
 Results chapter is mostly empty (only the listening study is written). Order: combined-control aggregation →
 check the flattening analysis uses the EBT-recipe baselines → Results figures/tables/text → small checks.
